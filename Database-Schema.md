@@ -16,7 +16,7 @@
 | userId       | integer  | not null, foreign key| 
 | name        | string    | not null              |
 | brand       | string    | not null              |
-| perfumer    | string    | not null              |
+| masterPerfumer   | string    | not null              |
 | perfumeImg  | string    | not null                      |
 
 * `userId` references `Users` table
