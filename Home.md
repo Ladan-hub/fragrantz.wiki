@@ -1,1 +1,1 @@
-Welcome to the fragrance1 wiki!
+Welcome to the Fragrantz wiki!
