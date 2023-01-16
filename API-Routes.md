@@ -7,11 +7,11 @@ A logged-in user is able to create a new perfume, edit and delete the perfume.
 
 > `READ /api/perfumes/`
 
-`READ /api/perfumes/:id`
+> `READ /api/perfumes/:id`
 
 > `PUT /api/perfumes/:id`
 
-> `DELETE` /api/perfumes/delete`
+> `DELETE /api/perfumes/delete`
 
 ## Comments 
 
