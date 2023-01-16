@@ -15,7 +15,7 @@ A logged-in user is able to create a new perfume, edit and delete the perfume.
 
 ## Comments 
 
-A logged-in user is able to comment on perfumes created by other users. He/She is also able to delete the comment. 
+A logged-in user is able to comment on perfumes created by other users, edit and delete the comment.
 
 > `CREATE /api/comments/:id`
 
