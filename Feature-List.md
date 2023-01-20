@@ -18,14 +18,14 @@ Fragrantz lets you upload pictures of the fragrances in your fragrance collectio
 
 ## 2. Perfume Display 
 
-* Users can see the display of each fragrance photo, the name of the fragrance, the brand, and the master perfumer, the username of the username if the user who uploaded the image . 
+* Users can see the display of all fragrances. 
 * Users can click on the fragrance picture and be directed to the fragrance detail page. 
 * Users can upload photos from their own perfume collections, view them, update them, or delete them.
 
 ## 3. Perfume Detail Page
 
-* The detail page will include the information about the perfume (name, brand, and master perfume). It will also display the comments made about the perfume as well as a field to make new comments. 
+* The detail page will include the information about the perfume (name, brand, perfumer, and description). It will also display a form allowing others to leave comments. All comments left by users will also be viewed on this page. 
 
 ## 4. Comments
 
-* Users can make, view, update, and delete their comment in the detail page of each perfume. They can only view the comment that other users have made. 
+* Users can make, view, update, and delete their comment in the detail page of each perfume.
