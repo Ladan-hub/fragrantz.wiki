@@ -17,6 +17,8 @@
 | name        | string    | not null              |
 | brand       | string    | not null              |
 | masterPerfumer   | string    | not null              |
+| scentProfile   | string    | not null              |
+| description   | string    | not null              |
 | perfumeImg  | string    | not null                      |
 
 * `userId` references `Users` table
@@ -34,5 +36,6 @@
 * `userId` references `Users` table
 * `perfumeId` references `Perfumes` table
 
+<img width="850" alt="Screen Shot 2023-01-21 at 12 54 17 PM" src="https://user-images.githubusercontent.com/77522504/213860756-3da53052-25a4-4b7b-9d5b-037bd74cd84d.png">
 
-<img width="1043" alt="Screen Shot 2022-08-20 at 3 50 00 AM" src="https://user-images.githubusercontent.com/77522504/185718868-d5ba016c-8076-4c0b-854a-c0210a9a00ad.png">
+
